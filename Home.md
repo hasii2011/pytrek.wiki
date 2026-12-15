@@ -1,3 +1,4 @@
-Welcome to the pytrek wiki!
+Welcome to the PyTrek wiki!
 
-The project release notes are posted to the right of here
+## Release Notes
+[Release 0.0.5](ReleaseNotes-0.0.5)
