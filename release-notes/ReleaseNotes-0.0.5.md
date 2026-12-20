@@ -1,7 +1,12 @@
 # Release Notes 0.0.5
 
 ## High-Level Summary
-This is a major gameplay balance, UI usability, and stability release for PyTrek. It introduces:
+This is a major update for
+- gameplay balance
+- UI usability and 
+- stability release for PyTrek. 
+
+ It introduces:
 
 - End-of-game outcome tracking (Victory, Out of Energy, Time Expired) with a modal Game Over dialog and low-resource console warnings
 - Canonical Super Star Trek (SST2K) gameplay balancing across:
